@@ -1,0 +1,8 @@
+{
+  "name": " AI Brain1",
+  "description": "A comprehensive AI platform for multi-modal generation, including text, images, videos, and real-time voice conversations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

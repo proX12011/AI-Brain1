@@ -1,0 +1,95 @@
+
+:root {
+    --gemini-gradient: linear-gradient(135deg, #4285f4 0%, #9159ff 50%, #f44336 100%);
+    --sb-track: transparent;
+    --sb-thumb: #cbd5e1;
+    --sb-thumb-hover: #94a3b8;
+    --primary-blue: #2563eb;
+}
+
+.dark {
+    --sb-thumb: #1e293b;
+    --sb-thumb-hover: #334155;
+    --primary-blue: #3b82f6;
+}
+
+.gemini-gradient {
+    background: var(--gemini-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Professional Message Bubbles */
+.msg-container {
+    max-width: 85%;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.msg-user {
+    background: var(--primary-blue);
+    color: white;
+    border-radius: 24px 24px 4px 24px;
+    padding: 16px 20px;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+}
+
+.msg-model {
+    background: white;
+    color: #0f172a;
+    border-radius: 24px 24px 24px 4px;
+    padding: 20px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.dark .msg-model {
+    background: #1e293b;
+    color: #f8fafc;
+    border-color: #334155;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Glassmorphism for Input Area */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+}
+
+.dark .glass-panel {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.icon-btn {
+    @apply p-3 rounded-2xl transition-all duration-300 flex items-center justify-center hover:scale-110 active:scale-90;
+}
+
+.icon-btn-primary {
+    @apply bg-blue-600 text-white shadow-lg shadow-blue-500/30 hover:bg-blue-700;
+}
+
+.icon-btn-ghost {
+    @apply text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-500;
+}
+
+/* Animations */
+.message-appear {
+    animation: slideUpFade 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideUpFade {
+    from { opacity: 0; transform: translateY(20px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.suggestion-card {
+    @apply bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 p-5 rounded-[2rem] text-right transition-all cursor-pointer hover:border-blue-500 dark:hover:border-blue-400 hover:shadow-xl;
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+.dark .custom-scrollbar::-webkit-scrollbar-thumb { background: #334155; }
